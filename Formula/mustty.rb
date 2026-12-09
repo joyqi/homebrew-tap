@@ -1,28 +1,28 @@
 class Mustty < Formula
   desc "Distraction-free Markdown writer for the terminal"
   homepage "https://github.com/joyqi/mustty"
-  version "0.1.8"
+  version "0.1.9"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/joyqi/mustty/releases/download/v0.1.8/mustty-aarch64-apple-darwin.tar.gz"
-      sha256 "95bd32c829233d11f123951da5edf10f2c1c930d0c1b448861933b4ba2715ff2"
+      url "https://github.com/joyqi/mustty/releases/download/v0.1.9/mustty-aarch64-apple-darwin.tar.gz"
+      sha256 "f15f1e42b1c8950da5019c41c0eab10166c6a507267dc8bebb444d8ccd5222f1"
     end
     on_intel do
-      url "https://github.com/joyqi/mustty/releases/download/v0.1.8/mustty-x86_64-apple-darwin.tar.gz"
-      sha256 "48f99b5fce8da953583400a5d26b3dd2facb87758ffbce77c722760251a46e82"
+      url "https://github.com/joyqi/mustty/releases/download/v0.1.9/mustty-x86_64-apple-darwin.tar.gz"
+      sha256 "2607d06780e0abc2fc593cfbc39ad3be12b2a088992d3895d1df9757387bbead"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/joyqi/mustty/releases/download/v0.1.8/mustty-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "1538b47717b2667f74138582d476adeb44380116be1b4cda762b62f207975b9f"
+      url "https://github.com/joyqi/mustty/releases/download/v0.1.9/mustty-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "507d65a0f116975e75959b7e33d0e4079070ce4e1da8afb551d1ccc26cad1d56"
     end
     on_intel do
-      url "https://github.com/joyqi/mustty/releases/download/v0.1.8/mustty-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "63ae80630656788f473e19d2f4572a6b1cc9b6788d9081fd5fa0e1294d8c85be"
+      url "https://github.com/joyqi/mustty/releases/download/v0.1.9/mustty-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "b3d71c30ecf84754760aae04b55cd848f40f56f6d226fdd64bcc9d6af31363bd"
     end
   end
 
